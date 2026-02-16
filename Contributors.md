@@ -138,7 +138,7 @@
 - [RickFerrDev](https://github.com/RickFerrDev)
 - DJ was here
 - Saiteja
-- Camille Yu
+- [Camille Yu](https://github.com/kidcat8288)
 - rao was here.
 - Mayan was here
 - [Divine Success](https://github.com/Successinnovatia)
